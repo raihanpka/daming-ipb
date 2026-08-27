@@ -1,5 +1,29 @@
+
 # Data Mining IPB
 [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/raihanpka/daming-ipb/blob/master)
+
+📖 **BARU DI DAMING? MULAI DARI SINI**
+
+Data Mining (Daming) IPB merupakan komunitas terbuka bagi mahasiswa IPB dari berbagai jurusan dan angkatan yang tertarik untuk belajar dan berkembang di bidang **Data Science, Machine Learning, dan Artificial Intelligence**.
+
+🌱 **Masih pemula? Tenang.**
+
+Kamu tidak harus sudah jago coding atau memiliki pengalaman Data Science untuk mulai belajar.
+Untuk mulai dari dasar, kami menyarankan alur:
+
+**Python → Data Analysis → Machine Learning → AI**
+
+📚 **Rekomendasi belajar untuk pemula:**  
+
+[Kaggle Learn](https://www.kaggle.com/learn)
+
+💬 **Ingin belajar bersama atau punya pertanyaan?**  
+
+Bergabung di [grup WhatsApp Daming](https://chat.whatsapp.com/EJu7M2xUNliHMlnhXHwuN7)
+
+🏆 **Tertarik mengikuti kompetisi?**  
+
+Informasi lomba dan matchmaking tim dibagikan melalui komunitas Daming.
 
 Selamat datang! 👋
 
@@ -44,6 +68,31 @@ Daftar isi berikut berisi urutan pembelajaran yang telah disusun berdasarkan uru
 3. Pengalaman Proyek dengan Challenge: Mengerjakan proyek machine learning secara menyeluruh, mulai dari pengumpulan data hingga deployment model, sehingga siap menghadapi tantangan dunia nyata.
 
 ## Kredit
+
 - Copyright © 2025 - Data Mining IPB
 - Disusun oleh: [Raihan Putra Kirana](https://instagram.com/raihanpka)
 
+---
+
+## 🚀 Lanjut Belajar Bersama Daming
+
+Repository ini berfungsi sebagai **resource dan arsip pembelajaran** Daming.
+
+Untuk mendapatkan informasi terbaru mengenai **meet, challenge, project, kompetisi, dan kegiatan komunitas lainnya**, bergabunglah di:
+
+👉 **[Grup WhatsApp Daming](https://chat.whatsapp.com/EJu7M2xUNliHMlnhXHwuN7)**
+
+📱 Instagram: [@damingipb](https://instagram.com/damingipb)  
+📺 YouTube: [Data Mining IPB](https://youtube.com/@DataMiningIPB)  
+💼 LinkedIn: [IPB Data Mining Community](https://www.linkedin.com/company/daming-ipb/)
+
+**Happy Mining! 
+
+
+
+## Kredit
+- Copyright © 2025 - Data Mining IPB
+- Disusun oleh: 
+
+[Raihan Putra Kirana](https://instagram.com/raihanpka)
+[Naufal Ghifari Afdhala](https://www.linkedin.com/in/nghifari/)
